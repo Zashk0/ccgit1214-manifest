@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: ccgit1214-sync-canary
+  namespace: ccgit1214
+  labels:
+    managed_by: bughunt
+    run: ccgit1214
+data:
+  marker: "ccgit1214-gitendpoint-sync-proof-2026-12-14"

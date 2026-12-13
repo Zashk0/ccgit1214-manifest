@@ -1,0 +1,15 @@
+apiVersion: iam.cnrm.cloud.google.com/v1beta1
+kind: IAMPolicyMember
+metadata:
+  name: ccgit1214-canary-viewer
+  namespace: ccgit1214
+  labels:
+    managed_by: bughunt
+    run: ccgit1214
+spec:
+  member: serviceAccount:ccgit1214-canary@grounded-apogee-479416-u2.iam.gserviceaccount.com
+  role: roles/viewer
+  resourceRef:
+    apiVersion: resourcemanager.cnrm.cloud.google.com/v1beta1
+    kind: Project
+    external: projects/grounded-apogee-479416-u2
